@@ -1,4 +1,3 @@
-# Assigning Modifiers Through NBT
 Modifiers function off of NBT data, so adding a modifier to an item is just as easy as giving it a NBT tag! There's currently four types of tags; Randomize, Rarity, Rarity Weight, and Modifier.
 
 ### Randomize Tag
