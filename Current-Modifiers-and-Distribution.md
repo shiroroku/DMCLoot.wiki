@@ -1,6 +1,7 @@
 ### Prefixes:
 | Name | Applicable to | Ability |
 | --- | --- | --- |
+| Aquatic | Armor | % Swim speed, Stacks |
 | Fire | Swords/Axes | +Flat damage, +Seconds on fire |
 | Frost | Swords/Axes | +Flat damage, +Seconds of slowness |
 | Lifesteal | Swords/Axes | % Damage dealt is healed |
@@ -24,5 +25,5 @@
 | Pickaxes | 2 | 3 | 6 |
 | Shovels | 2 | 3 | 6 |
 | Other Tools | 2 | 2 | 4 |
-| Armor | 2 | 2 | 4 |
+| Armor | 3 | 2 | 6 |
 | Shields | 0 | 2 | 2 |
