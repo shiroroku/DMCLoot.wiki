@@ -18,12 +18,13 @@
 | Regeneration | Armor/Shields | % Healing per tick, Stacks |
 
 ### Distributions:
+(Unique Combinations includes empty affixes minus one to remove plain)
 | Type | Prefixes | Suffixes | Unique Combinations |
 | --- | --- | --- | --- | 
-| Axes | 5 | 4 | 20 |
-| Swords | 5 | 3 | 15 |
-| Pickaxes | 2 | 3 | 6 |
-| Shovels | 2 | 3 | 6 |
-| Other Tools | 2 | 2 | 4 |
-| Armor | 3 | 2 | 6 |
+| Axes | 5 | 4 | 29 |
+| Swords | 5 | 3 | 23 |
+| Pickaxes | 2 | 3 | 11 |
+| Shovels | 2 | 3 | 11 |
+| Other Tools | 2 | 2 | 8 |
+| Armor | 3 | 2 | 11 |
 | Shields | 0 | 2 | 2 |
