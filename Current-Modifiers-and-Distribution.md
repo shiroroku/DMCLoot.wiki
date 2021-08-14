@@ -2,7 +2,7 @@
 | Name | Applicable to | Ability |
 | --- | --- | --- |
 | Aquatic | Armor | % Swim speed, Stacks |
-| Critical | Swords/Axes | % Chance to critical attack |
+| Critical | Swords/Axes | % Chance to critical attack (the jump attack critical) |
 | Fire | Swords/Axes/Bows/Crossbows | +Flat damage, +Seconds on fire |
 | Frost | Swords/Axes/Bows/Crossbows | +Flat damage, +Seconds of slowness |
 | Lifesteal | Swords/Axes/Bows/Crossbows | % Damage dealt is healed |
@@ -16,7 +16,7 @@
 | Learning | Swords/Axes/Bows/Crossbows | % Extra experience of the entity killed |
 | Speed | Pickaxes/Axes/Shovels | % Faster mining speed |
 | Swiftness | Tools/Armor | % Faster move speed, Stacks |
-| Regeneration | Armor/Shields | % Healing per tick, Stacks |
+| Regeneration | Armor/Shields | % Healing per tick (player max health * % * 0.005), Stacks |
 
 ### Distributions:
 (Unique Combinations not including empty)
