@@ -14,6 +14,7 @@
 ### Suffixes:
 | Name | Applicable to | Ability |
 | --- | --- | --- |
+| Arcane Shielding | Armor/Shields | % Magic Damage resistance, Stacks (Potions, Wither Projectiles, Evoker Fangs, etc)
 | Guarding | Tools/Shields | % More armor, Stacks (not wearing armor is 0 so 50% more is still 0) |
 | Learning | Swords/Axes/Bows/Crossbows | % Extra experience of the entity killed |
 | Speed | Pickaxes/Axes/Shovels | % Faster mining speed |
@@ -30,8 +31,8 @@
 | Shovels | 2 | 3 | 6 |
 | Bows/Crossbows | 4 | 1 | 4 |
 | Other Tools | 2 | 2 | 4 |
-| Armor | 3 | 2 | 6 |
-| Shields | 0 | 2 | 2 |
+| Armor | 3 | 3 | 9 |
+| Shields | 0 | 3 | 3 |
 
 ### Damage Effects:
 #### Fire Damage:
